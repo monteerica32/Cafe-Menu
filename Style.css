@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+body {
+  background-color: #fff8f0;
+  color: #4b3f36;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.main {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 30px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #d87b5e;
+}
+
+
+.section {
+  font-size: 1.3rem;
+  margin: 15px 0 10px;
+  color: #7b503c;
+  border-bottom: 2px dotted #ffd1a4;
+  padding-bottom: 5px;
+}
+
+
+.items {
+  list-style: none;
+  text-align: left;
+  padding: 0 10px;
+}
+
+.items li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #f0c9a9;
+  font-size: 1rem;
+}
+
+
+.items span {
+  font-weight: bold;
+  color: #d87b5e;
+}
+
+
+.items li:hover {
+  background-color: #fff1e6;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+@media (max-width: 480px) {
+  .main {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .section {
+    font-size: 1.1rem;
+  }
+
+  .items li {
+    font-size: 0.95rem;
+  }
+}
